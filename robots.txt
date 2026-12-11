@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /events/
+
+Sitemap: https://invitations.pqstudios.net/sitemap.xml
